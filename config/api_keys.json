@@ -1,0 +1,10 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "paste you api key here",
+    "assistant_name": "JARVIS",
+    "user_name": "sir",
+    "ui_color": "#00d4ff",
+    "input_device": "",
+    "output_device": ""
+}
