@@ -84,10 +84,10 @@
    "enabled": true,
    "source": "",
    "created": 1795380664.8429623,
-   "next_ts": 1795428000.0,
+   "next_ts": 1798549200.0,
    "last_run": 1795427724.7307713,
    "runs": 5,
-   "last_result": "ran"
+   "last_result": "skipped: missed by 51998 min"
   }
  ],
  "seeded": true
